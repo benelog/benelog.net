@@ -13,19 +13,19 @@ menu:
 
 | 기여 성격 | 건수 | | 기여 결과 | 건수 |
 |---|---:|---|---|---:|
-| 버그 수정 | 15 | | 반영 | 59 |
+| 버그 수정 | 15 | | 반영 | 62 |
 | 기능 개선 | 18 | | 참고 | 3 |
 | 문서 오류 | 45 | | 기각 | 5 |
-| 문서 개선 | 1 | | 진행 중 | 12 |
-| **합계** | **79** | | **합계** | **79** |
+| 문서 개선 | 2 | | 진행 중 | 10 |
+| **합계** | **80** | | **합계** | **80** |
 
 | 기여일자 | 코드 변경 | 변경 설명 | 기여 성격 | 기여 결과 | 반영 방식 |
 |---|---|---|---|---|---|
-| 2026-11-16 | [spring-batch#5669](https://github.com/spring-projects/spring-batch/pull/5669) | 참조 문서의 'Unit Testing' 장이 통합 테스트까지 다루는 내용과 맞지 않아 제목을 'Testing'으로 변경 | 문서 오류 | 진행 중 | 리뷰 대기 |
+| 2026-11-16 | [spring-batch#5669](https://github.com/spring-projects/spring-batch/pull/5669) | 참조 문서의 'Unit Testing' 장이 통합 테스트까지 다루는 내용과 맞지 않아 제목을 'Testing'으로 변경 | 문서 오류 | 반영 | 메인테이너 커밋 |
 | 2026-11-15 | [spring-batch#5667](https://github.com/spring-projects/spring-batch/pull/5667) | 참조 문서의 'Testing Individual Steps' 절에서 JobOperatorTestUtils의 메서드 이름 오류 수정 (launchStep -> startStep) | 문서 오류 | 진행 중 | 리뷰 대기 |
 | 2026-09-24 | [spring-framework#37330](https://github.com/spring-projects/spring-framework/pull/37330) | '-' 또는 '/'로 끝나는 SQL에서 NamedParameterUtils가 ArrayIndexOutOfBoundsException을 던지는 문제 수정 | 버그 수정 | 진행 중 | 리뷰 대기 |
 | 2026-09-24 | [spring-framework#37329](https://github.com/spring-projects/spring-framework/pull/37329) | DataClassRowMapper가 컬럼을 찾을 때 findColumn 예외 대신 ResultSetMetaData를 활용하도록 개선 | 기능 개선 | 반영 | merge (v7.1.0-RC2) |
-| 2026-09-19 | [spring-batch#5550](https://github.com/spring-projects/spring-batch/pull/5550) | 참조 문서 스키마 부록의 인덱스 권고 표가 4.2 이후의 실제 쿼리와 다른 문제 수정 | 문서 오류 | 진행 중 | 리뷰 대기 |
+| 2026-09-19 | [spring-batch#5550](https://github.com/spring-projects/spring-batch/pull/5550) | 참조 문서 스키마 부록의 인덱스 권고 표가 4.2 이후의 실제 쿼리와 다른 문제 수정 | 문서 오류 | 반영 | 메인테이너 커밋 |
 | 2026-08-09 | [spring-batch#5488](https://github.com/spring-projects/spring-batch/pull/5488) | ResourcesItemReader를 설정하는 ResourcesItemReaderBuilder 추가 (파일 패턴 지정 지원) | 기능 개선 | 반영 | 메인테이너 커밋 (v6.1.0-M2) |
 | 2026-08-04 | [rust#160508](https://github.com/rust-lang/rust/pull/160508) | 컴파일러 주석과 테스트 코드의 중복 단어 표기 수정 ("the the" -> "the", "for for" -> "for") | 문서 오류 | 기각 | 내부 문서의 오탈자만 고치는 기여는 받지 않는 프로젝트 정책 |
 | 2026-08-04 | [kotlin#7235](https://github.com/JetBrains/kotlin/pull/7235) | 주석, KDoc, 오류 메시지의 중복 단어 표기 수정 ("the the" -> "the", "for for" -> "for") | 문서 오류 | 진행 중 | 리뷰 승인, merge 대기 |
@@ -60,6 +60,7 @@ menu:
 | 2026-07-19 | [spring-batch#5464](https://github.com/spring-projects/spring-batch/pull/5464) | 프록시가 적용된 빈에서도 배치 관측 기능이 동작하도록 수정 | 버그 수정 | 반영 | merge (v6.0.6) |
 | 2026-04-10 | [intel/vision-drivers#35](https://github.com/intel/vision-drivers/pull/35) | 펌웨어가 지원하지 않는 장치에 SET_HOST_IDENTIFIER 명령을 보내 초기화가 실패하는 문제 수정 | 버그 수정 | 참고 | 같은 수정을 포함한 다른 기여자의 PR([#38](https://github.com/intel/vision-drivers/pull/38))로 merge |
 | 2025-12-07 | [spring-batch#5140](https://github.com/spring-projects/spring-batch/pull/5140) | ResourcelessJobRepository의 조회 로직 개선과 삭제 연산 추가 | 기능 개선 | 반영 | 메인테이너 커밋 (v6.0.1) |
+| 2025-11-28 | [spring-batch@aa6fbcd](https://github.com/spring-projects/spring-batch/commit/aa6fbcd388dd43c5b6074ca2206e821747871b62) | 이슈 [#5040](https://github.com/spring-projects/spring-batch/issues/5040)에 정리해 올린 MySQL JDBC 옵션(스트리밍, useCursorFetch, rewriteBatchedStatements)이 참조 문서의 데이터베이스 팁 부록에 반영 | 문서 개선 | 반영 | 메인테이너 커밋 |
 | 2025-11-27 | [spring-batch#5116](https://github.com/spring-projects/spring-batch/pull/5116) | MetaDataInstanceFactory에서 JobParameters가 전달되지 않는 문제 수정 | 버그 수정 | 반영 | 메인테이너 커밋 (v6.0.1) |
 | 2025-11-01 | [spring-batch#5071](https://github.com/spring-projects/spring-batch/pull/5071) | MultiResourceItemReaderBuilder에 패턴으로 여러 파일을 지정하는 기능 추가 | 기능 개선 | 반영 | 메인테이너 커밋 (v6.1.0-M2) |
 | 2025-06-27 | [spring-boot#46228](https://github.com/spring-projects/spring-boot/pull/46228) | spring.batch.job.enabled 프로퍼티의 잘못된 설명 수정 | 문서 오류 | 반영 | 메인테이너 커밋 (v3.4.8) |
