@@ -16,8 +16,8 @@ menu:
 | 버그 수정 | 15 | | 반영 | 72 |
 | 기능 개선 | 19 | | 참고 | 3 |
 | 문서 오류 | 45 | | 기각 | 5 |
-| 문서 개선 | 13 | | 진행 중 | 12 |
-| **합계** | **92** | | **합계** | **92** |
+| 문서 개선 | 12 | | 진행 중 | 11 |
+| **합계** | **91** | | **합계** | **91** |
 
 | 기여일자 | 코드 변경 | 변경 설명 | 기여 성격 | 기여 결과 | 반영 방식 |
 |---|---|---|---|---|---|
@@ -29,7 +29,6 @@ menu:
 | 2026-12-21 | [rattlelang/awesome-rattle#47](https://github.com/rattlelang/awesome-rattle/pull/47) | Rattle 프로젝트 목록에 Markdown 렌더링 라이브러리 rattle-mark 추가 | 문서 개선 | 진행 중 | 리뷰 대기 |
 | 2026-12-21 | [linyiru/awesome-rattle#12](https://github.com/linyiru/awesome-rattle/pull/12) | Rattle 프로젝트 목록에 웹 프레임워크 Keratine 추가 | 문서 개선 | 반영 | merge |
 | 2026-12-21 | [linyiru/awesome-rattle#11](https://github.com/linyiru/awesome-rattle/pull/11) | Rattle 프로젝트 목록에 Markdown 렌더링 라이브러리 rattle-mark 추가 | 문서 개선 | 반영 | merge |
-| 2026-12-21 | [mikamika06/awesome-rattle#22](https://github.com/mikamika06/awesome-rattle/pull/22) | Rattle 프로젝트 목록에 Markdown 렌더링 라이브러리 rattle-mark 추가 | 문서 개선 | 진행 중 | 리뷰 대기 |
 | 2026-12-21 | [govard108/awesome-rattle#8](https://github.com/govard108/awesome-rattle/pull/8) | rattle-mark 항목의 설명을 새로 증명된 내용(안전한 HTML만 쓰고, 패닉 없이 항상 끝남)에 맞게 갱신 | 문서 개선 | 반영 | merge |
 | 2026-12-21 | [govard108/awesome-rattle#4](https://github.com/govard108/awesome-rattle/pull/4) | Rattle 프로젝트 목록에 Markdown 렌더링 라이브러리 rattle-mark 추가 | 문서 개선 | 반영 | merge |
 | 2026-12-21 | [govard108/awesome-rattle#3](https://github.com/govard108/awesome-rattle/pull/3) | Keratine 항목의 설명에 제공 기능(HTTP/2, TLS 1.3, 템플릿, HTTP 클라이언트, OpenTelemetry, DB 드라이버) 보강 | 문서 개선 | 반영 | merge |
