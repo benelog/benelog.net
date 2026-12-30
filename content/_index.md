@@ -32,17 +32,19 @@ menu:
     * https://english.benelog.net : 영어 학습 노트
     * https://chain.benelog.net : 습관 달력 앱 Habit Chain
     * https://til.benelog.net : Today I Learned 기록장
-* 학습 도구
-    * https://book-play.benelog.net : 삽화가 있는 영어 책으로 배우는 텍스트 어드벤처
-    * https://flashcard.benelog.net : 카드를 뒤집으며 외우는 학습 앱
-* 게임
-    * https://casual-games.benelog.net : 브라우저 게임 모음
-    * https://sim-office.benelog.net : 미국 소도시의 회사 생활을 다룬 3D 오픈 월드 게임
 * 옛 기록 보관소
     * https://atdt.benelog.net : 1990년대 PC통신 갈무리 글
     * https://qb-attic.benelog.net : 옛 QuickBasic 프로그램을 웹으로 다시 구현
     * https://me2day.benelog.net : 미투데이 (아카이빙)
     * https://pages.benelog.net : 과거 작성 페이지 모음
+* 학습 도구와 컨텐츠
+    * http://blueprints.benelog.net/ : DIY 제품 설계도 모음
+    * https://paper-workshop.benelog.net/ : 종이 장난감 설계도 모음
+    * https://book-play.benelog.net : 삽화가 있는 영어 책으로 배우는 텍스트 어드벤처
+    * https://flashcard.benelog.net : 카드를 뒤집으며 외우는 학습 앱
+* 게임
+    * https://casual-games.benelog.net : 브라우저 게임 모음
+    * https://sim-office.benelog.net : 미국 소도시의 회사 생활을 다룬 3D 오픈 월드 게임
 
 ## 오픈소스 저장소
 * https://github.com/benelog
